@@ -34,9 +34,10 @@ Zo kunnen ze samen een les volgen of een cursus etc.
 
 **Features**
 
-- Matching met ander gebruikers met dezelfde 
-- 
-- 
+- Moet kunnen matchen met andere mensen met vergelijkbare interesses 
+- Moet kunnen kiezen uit meerdere hobby's en skills en die kunnen instellen.
+(- Moet kunnen matchen met de aangegeven gender voorkeuren)
+
 
 
 # Week2

@@ -36,7 +36,7 @@ Zo kunnen ze samen een les volgen of een cursus etc.
 
 - Moet kunnen matchen met andere mensen met vergelijkbare interesses 
 - Moet kunnen kiezen uit meerdere hobby's en skills en die kunnen instellen.
-(- Moet kunnen matchen met de aangegeven gender voorkeuren)
+- (Moet kunnen matchen met de aangegeven gender voorkeuren)
 
 
 

@@ -3,7 +3,12 @@ Als een gebruiker van skillspark wil ik nieuwe mensen leren kennen die vergelijk
 
 requirements:
 
-- De gebruiker moet hun hobby's en skills kunnen aangeven.
-- De gebruiker moet andere gebruikers met dezelfde hobby's en skills te zien krijgen.
-- De gebruiker moet ja en nee kunnen swipen op de gebruikers.
-- De gebruiker moet hun naam en leeftijd kunnen weergeven.
+- De gebruiker moet hun hobby's en skills kunnen aanvinken. (must have)
+- De gebruiker moet meerdere hobby's en skills te zien krijgen. (must have)
+- De gebruiker moet andere gebruikers met dezelfde hobby's en skills te zien krijgen. (must have)
+- De gebruiker moet ja en nee kunnen swipen op de gebruikers. (would have)
+- De gebruiker moet hun naam en leeftijd kunnen weergeven. (could have)
+- De interface moet mobile-first zijn. (must have)
+- De interface moet bestaan uit meerdere pagina's die met elkaar communiceren. (must have)
+
+

@@ -1,5 +1,6 @@
-# Week1
-Deze week hebben we een concept bedacht en job stories geschreven. 
+#introductie
+Ik heb de opdracht gekregen om een dating app te maken naar keuze. De richting die ik heb gekozen 
+is dat mensen kunnen matchen gebaseerd op hun hobby's.
  
 **Concept**
 Mensen die een nieuwe sport of skill willen leren maar 
@@ -38,10 +39,7 @@ Zo kunnen ze samen een les volgen of een cursus etc.
 - Moet kunnen kiezen uit meerdere hobby's en skills en die kunnen instellen.
 - (Moet kunnen matchen met de aangegeven gender voorkeuren)
 
-
-
-# Week2
-We hebben vandaag verschillende populaire GitHub readMe's opgezocht om te kijken welke onderdelen in de readMe moeten. Hier is een lijstje met onderdelen die in de readMe moeten:
+Hieronder is mijn onderzoek over welke onderdelen in een readme moeten te zien.
 
 **Inhoudsopgave**
 * Features en uitleg van het project( met screenshots )

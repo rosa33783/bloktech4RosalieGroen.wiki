@@ -10,3 +10,7 @@ Zo krijg ik de verschillende intenties van mensen duidelijk op een rij.
 - Als een gebruiker van skillspark wil ik nieuwe mensen leren kennen die vergelijkbare hobby’s hebben, zodat we samen een community kunnen opbouwen en elkaar kunnen helpen met het doorzetten van die hobby.
 
 - Als een gebruiker van skillspark wil ik nieuwe new skills opdoen met nieuwe mensen op een romantische manier, zodat  ik op een natuurlijke manier met mensen in gesprek kan komen.
+
+
+
+Ik heb uiteindelijk gekozen voor Job Story 4.

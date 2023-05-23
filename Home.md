@@ -4,13 +4,6 @@ Hier kan je al mijn onderzoek en documentatie van mijn project zien.
 
 
 
-**Requirements**
-- De gebruiker moet kunnen inloggen met hun persoonlijke gegevens.
-- De gebruiker moet hun hobby's en skills kunnen aangeven.
-- De gebruiker moet andere gebruikers met dezelfde hobby's en skills te zien krijgen
-- De gebruiker moet ja en nee kunnen swipen op de gebruikers
-- De gebruiker moet hun naam en leeftijd kunnen weergeven
-
 **Wireframes**
 
 <img width="587" alt="Screenshot 2023-04-24 at 14 15 45" src="https://user-images.githubusercontent.com/112877989/233993411-7be0cdd5-8a74-4001-85b5-4c832e23223e.png">

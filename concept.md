@@ -1,4 +1,4 @@
-#Mijn concept
+**Mijn concept**
 
 Mensen die een nieuwe hobby of skill willen leren maar 
 niet zelf die stap willen/kunnen zetten, kunnen op de matching app 

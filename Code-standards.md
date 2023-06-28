@@ -1,0 +1,10 @@
+When multiple developers work on the same project, having code standards in place facilitates collaboration. Developers can easily understand and work with each other's code, making the development process more efficient. It also promotes a sense of cohesion and unity within the development team. Ofcourse for A1 I didn't work with a team but living up to these coding standards is the key to readable and easy to understand code.
+
+Here are some of the Code Standards I followed in my project:
+
+- CamelCase: CamelCase is a naming convention where each word is written together without spaces, and the first letter of each subsequent word is capitalized. For example, myVariableName or calculateTotalAmount(). It helps make code more readable and consistent.
+- Hex Color Codes: Hex color codes are a way to represent colors using a combination of six characters: numbers from 0 to 9 and letters from A to F. They are widely used in web development to specify colors in CSS. For example, #FF0000 represents pure red. Hex color codes provide a wide range of color options and allow for precise color selection.
+- EM: EM is a unit of measurement used in web development to define sizes relative to the font size of the parent element. It allows for scalable and flexible designs. For example, if the font size of a paragraph is 16 pixels, setting an element's size to 1em would make it the same size as the font in that paragraph.
+- Semantic Correct HTML: Semantic HTML means using HTML tags that convey the meaning and structure of the content. It involves using appropriate tags to represent different parts of a webpage. For example, using <header> for the header section, <nav> for navigation menus, and <article> for self-contained articles. Semantic HTML improves accessibility and helps search engines understand the content better.
+
+Following these code standards helps make code more readable, consistent, and maintainable. It improves collaboration among developers and ensures that code is well-structured and easy to understand.

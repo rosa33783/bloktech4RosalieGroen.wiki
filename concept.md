@@ -1,17 +1,9 @@
-**Mijn concept**
+People who want to learn a new hobby or skill but may not have the motivation or ability to take the first step can use the SkillSpark app to find others who are also looking to expand their skills and hobbies. They can connect with like-minded individuals and participate in activities such as taking lessons or courses together. SkillSpark provides an opportunity not only for romantic dates but also for making new friends and exploring different communities.
 
-Mensen die een nieuwe hobby of skill willen leren maar 
-niet zelf die stap willen/kunnen zetten, kunnen op de matching app 
-andere mensen vinden die ook hun skills/hobby's willen uitbreiden.
-Zo kunnen ze samen een les volgen of een cursus etc.
-Dit kan natuurlijk een romantische date zijn maar,
-kan ook een hele leuke manier zijn om nieuwe vrienden te maken
-en andere community's te leren kennen.
+**Features:**
 
-**Features**
+Matching with people who have similar interests: SkillSpark allows users to find and connect with others who share their hobbies and skills.
+Multiple hobby and skill options: Users can select from a range of hobbies and skills that they are interested in and want to explore further.
+Optional gender preferences: Users can specify their gender preferences to help find matches that align with their preferences.
 
-- Moet kunnen matchen met andere mensen met vergelijkbare interesses 
-- Moet kunnen kiezen uit meerdere hobby's en skills en die kunnen instellen.
-- (Moet kunnen matchen met de aangegeven gender voorkeuren)
-
-conceptnaam: SkillSpark
+Concept Name: SkillSpark

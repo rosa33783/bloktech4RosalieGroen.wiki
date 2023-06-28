@@ -8,7 +8,7 @@ APIs make it easier for developers to connect their applications with other syst
 
 The API's i used for this app are fetch and an weatherAPI. I didn't want to make it too hard for myself so I went with some easy ones. Here I have a little research about the fetch and weather API:
 
-#fetch#
+# fetch
 The Fetch API is a modern JavaScript interface that provides a way to make network requests to retrieve resources from a server. It is built into web browsers and allows developers to interact with web APIs and fetch data asynchronously.
 
 With the Fetch API, developers can send HTTP requests, such as GET, POST, PUT, DELETE, etc., to retrieve data from an API endpoint. The Fetch API returns a Promise that resolves to the response from the server.

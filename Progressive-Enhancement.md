@@ -8,11 +8,14 @@ Here are some key points about progressive enhancement:
 - Feature Detection: Check for browser features using JavaScript libraries like Modernizr to adapt the website's behavior for different browsers.
 - Graceful Degradation: Ensure the website still functions and provides a good user experience even if some features are not supported by older browsers.
 - Performance Optimization: Optimize file sizes, reduce HTTP requests, optimize images, and implement caching strategies to improve website performance.
-- Accessibility: Build websites that are accessible to all users, including those with disabilities, by using proper HTML structure and following accessibility standards.
-Enhancement Layers: Add enhanced features and experiences for users with modern technology while ensuring the basic usability of the website for all users.
+- Accessibility:Build websites that are accessible to all users, including those with disabilities, by using proper HTML structure and following accessibility standards.
+- Enhancement Layers: Add enhanced features and experiences for users with modern technology while ensuring the basic usability of the website for all users.
 
 - Progressive enhancement focuses on inclusivity, accessibility, and scalability, providing a better user experience across different devices and browsers.
 
 
-some of the progressive enhancement topics I implemented in my app are:
-- acessibility: All the images have alt text so screenreader can read it. I also added some invisible H1's so the screenreader can read the topics. So the app is more accessible to 
+Some of the progressive enhancement topics I implemented in my app are:
+- acessibility: All the images have alt text so screenreader can read it. I also added an invisible H1's so the screenreader can read the topics. So the app is more accessible for the screenreader.
+- Graceful Degradation: Added a fallback font for the older browsers. Error messages if the javascript is disabled and made the website still available if the CSS doesn't work.
+-Semantic HTML: checked the html in the W3C validatior.
+

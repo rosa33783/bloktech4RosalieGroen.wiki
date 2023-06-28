@@ -1,0 +1,14 @@
+
+
+ESLint is a popular linter for JavaScript and TypeScript code. A linter is a tool that analyzes your code for potential errors, style violations, and other issues, helping you catch and fix problems early in the development process. ESLint is highly configurable, which means you can customize its rules to match your coding style and project requirements.
+
+Here's how ESLint works:
+
+- Installation: First, you need to install ESLint as a development dependency in your project. You can do this using npm or yarn, the package managers for Node.js.
+- Configuration: ESLint requires a configuration file to specify the rules and settings for your project. This file is typically named .eslintrc and can be written in different formats, such as JavaScript, JSON, or YAML. You can also use package-specific configuration files like package.json. ESLint provides a wide range of rules that you can enable, disable, or customise according to your needs.
+- Running ESLint: Once you have ESLint installed and configured, you can run it on your codebase. You can run ESLint either from the command line or integrate it into your development environment or build process. For example, you can use the ESLint CLI to lint individual files or directories, or you can set up an integration with your code editor to provide real-time feedback as you write code.
+- Rule Checking: ESLint analyses your code based on the specified rules in your configuration file. It scans your JavaScript or TypeScript files and identifies issues such as syntax errors, unused variables, missing semicolons, inconsistent indentation, and more. ESLint provides a comprehensive set of built-in rules, and you can also install additional plugins or shareable configurations created by the community.
+- Output and Fixes: ESLint produces an output report that highlights the detected issues, including line numbers and descriptions of the problems. It also suggests potential fixes for some of the issues it finds. You can choose to apply these fixes automatically using the --fix option, which can save you time and effort in correcting common style violations.
+- Customisation: ESLint allows you to customise its behavior by enabling or disabling specific rules, adjusting rule options, or creating your own rules. This flexibility enables you to enforce consistent coding standards across your team or project and catch potential bugs or style issues before they become problematic.
+
+ESLint is widely adopted in the JavaScript and TypeScript communities and integrates with various development tools and frameworks. It helps improve code quality, maintainability, and collaboration by enforcing coding standards and catching potential issues early in the development process.

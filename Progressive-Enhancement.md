@@ -13,3 +13,6 @@ Enhancement Layers: Add enhanced features and experiences for users with modern 
 
 - Progressive enhancement focuses on inclusivity, accessibility, and scalability, providing a better user experience across different devices and browsers.
 
+
+some of the progressive enhancement topics I implemented in my app are:
+- acessibility: All the images have alt text so screenreader can read it. I also added some invisible H1's so the screenreader can read the topics. So the app is more accessible to 

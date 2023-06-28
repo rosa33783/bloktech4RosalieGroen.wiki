@@ -11,22 +11,22 @@ Here are some key concepts and features of Git:
 
 Git provides a comprehensive set of commands that enable developers to interact with the version control system. Here are some commonly used Git commands:
 
-git init: Initializes a new Git repository in the current directory.
-git clone [repository]: Creates a local copy of a remote repository.
-git add [file]: Adds a file or changes to the staging area, preparing them for the next commit.
-git commit -m "[message]": Records the changes in the staging area as a new commit with a descriptive message.
-git status: Shows the current status of the repository, including modified files, staged changes, and untracked files.
-git diff: Displays the differences between the working directory and the staging area.
-git diff --staged: Shows the differences between the staging area and the last commit.
-git push: Uploads local commits to a remote repository.
-git pull: Retrieves changes from a remote repository and merges them into the current branch.
-git branch: Lists all local branches and highlights the current branch.
-git checkout [branch]: Switches to a different branch or commit.
-git merge [branch]: Combines changes from the specified branch into the current branch.
-git remote -v: Lists the configured remote repositories and their URLs.
-git log: Displays the commit history, including commit messages, authors, dates, and unique identifiers.
-git reset [file]: Removes a file from the staging area, but keeps its changes in the working directory.
-git revert [commit]: Creates a new commit that undoes the changes made in the specified commit.
-git stash: Temporarily saves changes that are not ready to be committed, allowing you to switch to a different branch.
-git branch -d [branch]: Deletes a local branch.
+- git init: Initializes a new Git repository in the current directory.
+- git clone [repository]: Creates a local copy of a remote repository.
+- git add [file]: Adds a file or changes to the staging area, preparing them for the next commit.
+- git commit -m "[message]": Records the changes in the staging area as a new commit with a descriptive message.
+- git status: Shows the current status of the repository, including modified files, staged changes, and untracked files.
+- git diff: Displays the differences between the working directory and the staging area.
+- git diff --staged: Shows the differences between the staging area and the last commit.
+- git push: Uploads local commits to a remote repository.
+- git pull: Retrieves changes from a remote repository and merges them into the current branch.
+- git branch: Lists all local branches and highlights the current branch.
+- git checkout [branch]: Switches to a different branch or commit.
+- git merge [branch]: Combines changes from the specified branch into the current branch.
+- git remote -v: Lists the configured remote repositories and their URLs.
+- git log: Displays the commit history, including commit messages, authors, dates, and unique identifiers.
+- git reset [file]: Removes a file from the staging area, but keeps its changes in the working directory.
+- git revert [commit]: Creates a new commit that undoes the changes made in the specified commit.
+- git stash: Temporarily saves changes that are not ready to be committed, allowing you to switch to a different branch.
+- git branch -d [branch]: Deletes a local branch.
 These are just a few examples of Git commands. Git offers many more commands and options to manage repositories, handle branches, collaborate with others, resolve conflicts, and more. You can use the git help command followed by a specific command (e.g., git help commit) to access the official Git documentation for more detailed information on each command.

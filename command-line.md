@@ -1,0 +1,4 @@
+
+The command line, or CLI, is a text-based interface used to interact with a computer's operating system. It allows users to execute commands by entering text and receiving textual output. The command line offers flexibility, automation capabilities, and efficient management of files, system settings, and tasks. It is widely used by developers, system administrators, and power users for its power and efficiency.
+
+I mainly used the navigation and File Operations. The command line allows users to navigate through the file system, create, delete, copy, move, and manipulate files and directories. It provides commands to list directory contents, change directories, and perform various file-related tasks.

@@ -6,7 +6,7 @@ External APIs, on the other hand, are APIs created by other organizations or com
 
 APIs make it easier for developers to connect their applications with other systems or services without having to build everything from scratch. They provide a way to access data, perform actions, and use features from external sources, expanding the capabilities of their own applications.
 
-The API's i used for this app are fetch and an weatherAPI. I didn't want to make it too hard for myself so I went with some easy ones. Here I have a little research about the fetch and weather API:
+The API's I used for this app are fetch and an weatherAPI. I didn't want to make it too hard for myself so I went with some easy ones. Here I have a little research about the fetch and weather API:
 
 # fetch
 The Fetch API is a modern JavaScript interface that provides a way to make network requests to retrieve resources from a server. It is built into web browsers and allows developers to interact with web APIs and fetch data asynchronously.
@@ -25,3 +25,6 @@ The Fetch API has become the recommended approach for making HTTP requests in mo
 
 I used the fetch API to get the data from the weather API so it's like two in one.
 
+# Weather API
+
+The OpenWeatherMap API is a weather data provider that offers real-time weather information and forecasts for various locations worldwide. Developers can use this API to access current weather data by providing latitude and longitude coordinates. The API returns weather data in JSON format, which can be parsed to extract details such as temperature, humidity, wind speed, and weather descriptions. To use the API, developers need to sign up and obtain an API key. The OpenWeatherMap API provides additional features for weather forecasts, historical data, UV index, air pollution data, and more

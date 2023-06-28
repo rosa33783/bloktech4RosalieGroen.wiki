@@ -1,16 +1,12 @@
-Ik heb verschillende job stories gepakt om de verschillende soorten gebruikers goed voor mijzelf op een rijtje te krijgen.
-Zo krijg ik de verschillende intenties van mensen duidelijk op een rij.
+I have collected various job stories to understand the different types of users and their intentions more clearly. This helps me categorize the different intentions of people.
 
-- Als een gebruiker van skillspark, wil ik mensen vinden die samen met mij judo willen proberen, zodat ik het niet in mijn eentje hoef te doen. 
+- As a user of Skillspark, I want to find people who are willing to try judo together, so that I don't have to do it alone.
+- As a user of Skillspark, I want to find someone who is also learning to play the guitar, so that we can progress together and expand our skills.
+- As a user of Skillspark, I want to find someone who is open to taking on new challenges, so that we can learn useful new skills together.
+- As a user of Skillspark, I want to meet new people who share similar hobbies, so that we can build a community together and help each other with our dedication to those hobbies.
+- As a user of Skillspark, I want to acquire new skills with new people in a romantic way, so that I can naturally engage in conversations with others.
 
-- Als een gebruiker van skillspark, wil ik iemand vinden die ook gitaar aan het leren is zodat we samen verder kunnen komen en elkaars skills kunnen verbreden.
-
-- Als een gebruiker van skillspark wil ik iemand vinden die open is om nieuwe uitdagingen aan te gaan, zodat we samen nuttige nieuwe vaardigheden kunnen leren
-
-- Als een gebruiker van skillspark wil ik nieuwe mensen leren kennen die vergelijkbare hobby’s hebben, zodat we samen een community kunnen opbouwen en elkaar kunnen helpen met het doorzetten van die hobby.
-
-- Als een gebruiker van skillspark wil ik nieuwe new skills opdoen met nieuwe mensen op een romantische manier, zodat  ik op een natuurlijke manier met mensen in gesprek kan komen.
+These Job Stories illustrate various intentions and desires of Skillspark users. They highlight the importance of finding companionship, support, and opportunities for personal growth within a community of like-minded individuals.
 
 
 
-Ik heb uiteindelijk gekozen voor Job Story 4.

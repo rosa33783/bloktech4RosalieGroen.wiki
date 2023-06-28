@@ -8,7 +8,7 @@ APIs make it easier for developers to connect their applications with other syst
 
 The API's I used for this app are fetch and an weatherAPI. I didn't want to make it too hard for myself so I went with some easy ones. Here I have a little research about the fetch and weather API:
 
-# fetch
+# Fetch
 The Fetch API is a modern JavaScript interface that provides a way to make network requests to retrieve resources from a server. It is built into web browsers and allows developers to interact with web APIs and fetch data asynchronously.
 
 With the Fetch API, developers can send HTTP requests, such as GET, POST, PUT, DELETE, etc., to retrieve data from an API endpoint. The Fetch API returns a Promise that resolves to the response from the server.
@@ -23,8 +23,8 @@ The Fetch API offers a simple and flexible way to interact with APIs and retriev
 
 The Fetch API has become the recommended approach for making HTTP requests in modern JavaScript applications, replacing older techniques like XMLHttpRequest. It simplifies the process of fetching data from servers and is widely supported by modern browsers and JavaScript frameworks.
 
-I used the fetch API to get the data from the weather API so it's like two in one.
+I used the fetch API to get the data from the weather API so it's like two in one. 
 
 # Weather API
 
-The OpenWeatherMap API is a weather data provider that offers real-time weather information and forecasts for various locations worldwide. Developers can use this API to access current weather data by providing latitude and longitude coordinates. The API returns weather data in JSON format, which can be parsed to extract details such as temperature, humidity, wind speed, and weather descriptions. To use the API, developers need to sign up and obtain an API key. The OpenWeatherMap API provides additional features for weather forecasts, historical data, UV index, air pollution data, and more
+The OpenWeatherMap API is a weather data provider that offers real-time weather information and forecasts for various locations worldwide. Developers can use this API to access current weather data by providing latitude and longitude coordinates. The API returns weather data in JSON format, which can be parsed to extract details such as temperature, humidity, wind speed, and weather descriptions. To use the API, developers need to sign up and obtain an API key. The OpenWeatherMap API provides additional features for weather forecasts, historical data, UV index, air pollution data, and more. I used the weather API in my project so the users could check out the weather at their location so they could possibly take their hobby outside.

@@ -20,3 +20,6 @@ code standards
 
 command line
 - https://www.freecodecamp.org/news/command-line-for-beginners/
+
+dom manipulation
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Manipulating_documents

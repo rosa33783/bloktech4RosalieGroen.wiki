@@ -8,6 +8,14 @@ People who want to learn a new hobby or skill but may not have the motivation or
 
 Concept Name: SkillSpark
 
+SkillSpark is a unique dating app that goes beyond traditional matchmaking by focusing on shared interests, hobbies, and the desire to learn new skills. It caters to individuals who are enthusiastic about exploring new activities but may lack the motivation or resources to take the first step on their own. 
+
+- Connecting like-minded individuals: SkillSpark allows users to discover and connect with others who share their interests and passions. Whether it's learning a musical instrument, trying out a new sport, or delving into art, users can find potential matches who are equally excited about these activities.
+- Diverse range of options: SkillSpark offers a wide range of hobby and skill options to cater to various interests. From cooking and gardening to photography and coding, users can choose from numerous activities they wish to pursue.
+- Opportunities for growth and learning: The app provides a platform for users to engage in joint learning experiences. This can include taking lessons or courses together, attending workshops, or even organizing group activities related to their shared interests.
+- Building connections beyond romance: While SkillSpark does facilitate romantic connections, it also emphasizes the importance of building friendships and community. Users can expand their social circles by meeting like-minded individuals, exchanging knowledge, and supporting each other in their skill-building journeys.
+
+
 
 **Research other apps**
 

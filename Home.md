@@ -1,9 +1,9 @@
 This is the wiki for my matching application. Here, you can find all my research and documentation for my project.
 
-#h1 concept
+# concept
 People who want to learn a new hobby or skill but may not have the motivation or ability to take the first step can use the SkillSpark app to find others who are also looking to expand their skills and hobbies. They can connect with like-minded individuals and participate in activities such as taking lessons or courses together. SkillSpark provides an opportunity not only for romantic dates but also for making new friends and exploring different communities.
 
-#h1 features
+# features
 
 - Matching with people who have similar interests: SkillSpark allows users to find and connect with others who share their hobbies and skills.
 - Multiple hobby and skill options: Users can select from a range of hobbies and skills that they are interested in and want to explore further.
@@ -20,7 +20,7 @@ SkillSpark is a unique dating app that goes beyond traditional matchmaking by fo
 
 
 
-#h1 Research other apps
+# Research other apps
 
 Here you can see some of my research about apps which also have a match based on skills function.
 There are several dating apps that incorporate the concept of skills or shared interests into their matching algorithms. Here are a few examples:

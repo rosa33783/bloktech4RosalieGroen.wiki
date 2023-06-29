@@ -14,3 +14,6 @@ plugins
 API
 - https://openweathermap.org/api
 - https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+
+code standards
+- https://www.browserstack.com/guide/coding-standards-best-practices

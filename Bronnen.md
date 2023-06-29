@@ -17,3 +17,6 @@ API
 
 code standards
 - https://www.browserstack.com/guide/coding-standards-best-practices
+
+command line
+- https://www.freecodecamp.org/news/command-line-for-beginners/

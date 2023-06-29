@@ -26,3 +26,15 @@ dom manipulation
 
 ES5 ES6
 - https://www.javatpoint.com/es5-vs-es6#:~:text=ES5%20is%20an%20abbreviation%20of,write%20programs%20for%20complex%20applications.
+
+git
+- https://www.atlassian.com/git/tutorials/what-is-git#:~:text=Git%20is%20a%20mature%2C%20actively,as%20well%20as%20open%20source.
+
+linter
+- https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
+
+plugins
+- https://code.visualstudio.com/docs/editor/extension-marketplace
+
+progressive enhancement
+- https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement

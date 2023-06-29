@@ -2,3 +2,6 @@
 
 license
 - https://opensource.org/about/
+
+browser support
+-https://www.easytechjunkie.com/what-is-browser-support.htm#:~:text=Browser%20support%20refers%20to%20the,and%20communicate%20with%20that%20website.

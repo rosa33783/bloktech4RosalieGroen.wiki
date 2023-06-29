@@ -1,5 +1,3 @@
-
-
 license
 - https://opensource.org/about/
 
@@ -12,3 +10,7 @@ concept
 plugins
 - https://eslint.org/docs/latest/about/](https://eslint.org/docs/latest/about/ 
 - https://x-team.com/blog/best-vscode-extensions/
+
+API
+- https://openweathermap.org/api
+- https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API

@@ -23,3 +23,6 @@ command line
 
 dom manipulation
 - https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Manipulating_documents
+
+ES5 ES6
+- https://www.javatpoint.com/es5-vs-es6#:~:text=ES5%20is%20an%20abbreviation%20of,write%20programs%20for%20complex%20applications.

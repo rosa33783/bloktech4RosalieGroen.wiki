@@ -7,5 +7,5 @@ Below is my research on what sections should be included in a readme:
 - Contributors
 - License
 - How to use
-- Link to more information
-- Let me know if you need any further assistance or have any specific questions!
+
+

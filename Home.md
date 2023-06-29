@@ -1,15 +1,11 @@
-**introductie**
-Dit is de wiki voor mijn matching applicatie.
-Hier kan je al mijn onderzoek en documentatie van mijn project zien.
+This is the wiki for my matching application. Here, you can find all my research and documentation for my project.
 
-Hieronder is mijn onderzoek over welke onderdelen in een readme moeten te zien.
+Below is my research on what sections should be included in a readme:
 
-**Inhoudsopgave**
-* Features en uitleg van het project( met screenshots )
-* Installeren
-* Contributors
-* License
-* Uitleg hoe te gebruiken
-* Link naar meer info
-
-
+- Features and project explanation (with screenshots)
+- Installation
+- Contributors
+- License
+- How to use
+- Link to more information
+- Let me know if you need any further assistance or have any specific questions!
